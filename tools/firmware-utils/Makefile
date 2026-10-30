@@ -10,10 +10,10 @@ PKG_NAME:=firmware-utils
 PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_URL=$(PROJECT_GIT)/project/firmware-utils.git
-PKG_SOURCE_DATE:=2026-12-07
-PKG_SOURCE_VERSION:=97cc2ff9c306630cbb45772c7faa4c01ea4bee18
-PKG_MIRROR_HASH:=1ad8be0089c762c0fe56e5d865cc783d00e19256978e345306e890c471fced82
+PKG_SOURCE_URL=https://github.com/undisputed-seraphim/firmware-utils.git
+PKG_SOURCE_DATE:=2026-12-10
+PKG_SOURCE_VERSION:=e555499faae975f3f57268aeb48df8f37bdbdbfb
+PKG_MIRROR_HASH:=skip
 
 include $(INCLUDE_DIR)/host-build.mk
 include $(INCLUDE_DIR)/cmake.mk
